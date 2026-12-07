@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "title": "Luxury Green Villa",
+    "location": "Hyderabad",
+    "price": 12500000,
+    "type": "Villa",
+    "status": "Buy",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "area": 3200,
+    "image": "/images/villa.jpeg",
+    "description": "A beautiful luxury villa with spacious rooms, a private garden and modern interiors."
+  },
+  {
+    "id": 2,
+    "title": "Skyline Apartment",
+    "location": "Vijayawada",
+    "price": 6500000,
+    "type": "Apartment",
+    "status": "Buy",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "area": 1800,
+    "image": "/images/apartment.jpeg",
+    "description": "A modern apartment with excellent amenities and city views."
+  },
+  {
+    "id": 3,
+    "title": "Dream Independent House",
+    "location": "Rajahmundry",
+    "price": 4800000,
+    "type": "House",
+    "status": "Buy",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "area": 1500,
+    "image": "/images/house.jpeg",
+    "description": "A comfortable independent house in a peaceful residential area."
+  },
+  {
+    "id": 4,
+    "title": "Royal Premium Villa",
+    "location": "Visakhapatnam",
+    "price": 18000000,
+    "type": "Villa",
+    "status": "Buy",
+    "bedrooms": 5,
+    "bathrooms": 4,
+    "area": 4200,
+    "image": "/images/villa2.jpeg",
+    "description": "A premium villa with elegant architecture and spacious living areas."
+  },
+  {
+    "id": 5,
+    "title": "Urban Heights Apartment",
+    "location": "Hyderabad",
+    "price": 25000,
+    "type": "Apartment",
+    "status": "Rent",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 1200,
+    "image": "/images/apatrment2.jpeg",
+    "description": "A stylish rental apartment close to major business locations."
+  },
+  {
+    "id": 6,
+    "title": "Peaceful Family House",
+    "location": "Rajahmundry",
+    "price": 18000,
+    "type": "House",
+    "status": "Rent",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 1400,
+    "image": "/images/house2.jpeg",
+    "description": "A beautiful rental house suitable for families."
+  }
+]
