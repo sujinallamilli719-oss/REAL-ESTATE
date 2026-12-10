@@ -616,7 +616,167 @@ img {
   margin-bottom: 12px;
 }
 
+/* About Page Banner */
+
+.about-banner {
+  position: relative;
+  min-height: 310px;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(247, 244, 238, 0.98) 0%, rgba(247, 244, 238, 0.94) 54%, rgba(247, 244, 238, 0.15) 100%),
+    url("/images/house.jpeg") right 55% / cover no-repeat;
+  border-bottom: 1px solid #e8dfcf;
+}
+
+.about-banner::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 10px;
+  height: 100%;
+  background: var(--gold);
+}
+
+.about-banner-copy {
+  width: min(1200px, 92%);
+  margin: 0 auto;
+  padding: 55px 0;
+}
+
+.about-banner-eyebrow {
+  color: #94713e;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin-bottom: 12px;
+}
+
+.about-banner h1 {
+  max-width: 620px;
+  margin-bottom: 10px;
+  color: var(--navy);
+  font-size: clamp(38px, 5vw, 58px);
+}
+
+.about-banner-copy > p:last-child {
+  color: #52657a;
+  font-size: 18px;
+}
+
+/* Contact Page Banner */
+
+.contact-banner {
+  position: relative;
+  min-height: 270px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+  background:
+    linear-gradient(135deg, rgba(7, 26, 44, 0.96), rgba(16, 42, 67, 0.72)),
+    url("/images/apartment.jpeg") center 58% / cover no-repeat;
+}
+
+.contact-banner::after {
+  content: "";
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  right: -210px;
+  bottom: -290px;
+  border: 70px solid rgba(197, 165, 114, 0.16);
+  border-radius: 50%;
+}
+
+.contact-banner-content {
+  width: min(1200px, 92%);
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+  color: white;
+}
+
+.contact-banner-eyebrow {
+  color: #efd4a7;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin-bottom: 12px;
+}
+
+.contact-banner h1 {
+  color: white;
+  font-size: clamp(38px, 5vw, 56px);
+}
+
+.contact-banner-mark {
+  position: absolute;
+  right: 7%;
+  top: 50%;
+  z-index: 1;
+  transform: translateY(-50%);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(70px, 10vw, 130px);
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.09);
+  font-weight: 700;
+  letter-spacing: -8px;
+}
+
 /* Properties Page */
+
+.properties-banner {
+  position: relative;
+  isolation: isolate;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background:
+    linear-gradient(90deg, rgba(16, 42, 67, 0.98) 0%, rgba(16, 42, 67, 0.92) 48%, rgba(16, 42, 67, 0.18) 100%),
+    url("/images/villa2.jpeg") right 48% / cover no-repeat;
+}
+
+.properties-banner::after {
+  content: "";
+  position: absolute;
+  right: 5%;
+  bottom: 34px;
+  width: 170px;
+  height: 5px;
+  background: var(--gold);
+  box-shadow: -420px 28px 0 rgba(197, 165, 114, 0.55);
+}
+
+.properties-banner-content {
+  width: min(1200px, 92%);
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+  color: white;
+}
+
+.properties-banner-eyebrow {
+  color: #efd4a7;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin-bottom: 10px;
+}
+
+.properties-banner h1 {
+  max-width: 620px;
+  color: white;
+  font-size: clamp(38px, 5vw, 58px);
+  margin-bottom: 10px;
+}
+
+.properties-banner-content > p:last-child {
+  color: #e2e8f0;
+  font-size: 18px;
+}
 
 .filter-box {
   margin-bottom: 30px;
@@ -906,6 +1066,47 @@ img {
 
   .hero-content > p:not(.eyebrow) {
     font-size: 16px;
+  }
+
+  .properties-banner {
+    min-height: 250px;
+    background:
+      linear-gradient(rgba(16, 42, 67, 0.78), rgba(16, 42, 67, 0.78)),
+      url("/images/villa2.jpeg") center 55% / cover no-repeat;
+  }
+
+  .properties-banner::after {
+    right: 20px;
+    bottom: 24px;
+    width: 110px;
+    box-shadow: none;
+  }
+
+  .properties-banner h1 {
+    font-size: 38px;
+  }
+
+  .about-banner {
+    min-height: 250px;
+    background:
+      linear-gradient(rgba(247, 244, 238, 0.94), rgba(247, 244, 238, 0.94)),
+      url("/images/house.jpeg") center 55% / cover no-repeat;
+  }
+
+  .about-banner h1 {
+    font-size: 38px;
+  }
+
+  .contact-banner {
+    min-height: 220px;
+  }
+
+  .contact-banner h1 {
+    font-size: 38px;
+  }
+
+  .contact-banner-mark {
+    right: 3%;
   }
 
   .search-box,

@@ -48,9 +48,12 @@ function Properties() {
   return (
     <main>
 
-      <section className="page-banner">
-        <h1>Explore Properties</h1>
-        <p>Find a property that matches your lifestyle.</p>
+      <section className="properties-banner">
+        <div className="properties-banner-content">
+          <p className="properties-banner-eyebrow">CURATED HOMES &amp; SPACES</p>
+          <h1>Explore Properties</h1>
+          <p>Find a home that fits the way you live.</p>
+        </div>
       </section>
 
       <section className="container section">

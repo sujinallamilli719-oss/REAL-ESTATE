@@ -33,9 +33,12 @@ function Contact() {
   return (
     <main>
 
-      <section className="page-banner">
-        <h1>Contact Us</h1>
-        <p>We would love to hear from you.</p>
+      <section className="contact-banner">
+        <div className="contact-banner-content">
+          <p className="contact-banner-eyebrow">LET'S TALK ABOUT YOUR NEXT HOME</p>
+          <h1>Contact Us</h1>
+        </div>
+        <span className="contact-banner-mark" aria-hidden="true">DH</span>
       </section>
 
       <section className="container section contact-layout">

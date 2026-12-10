@@ -4,9 +4,12 @@ function About() {
   return (
     <main>
 
-      <section className="page-banner">
-        <h1>About DreamHomes</h1>
-        <p>Helping you discover your perfect home.</p>
+      <section className="about-banner">
+        <div className="about-banner-copy">
+          <p className="about-banner-eyebrow">ABOUT DREAMHOMES</p>
+          <h1>Homes Begin With Trust.</h1>
+          <p>Helping people discover spaces that feel just right.</p>
+        </div>
       </section>
 
       <section className="container section about-layout">

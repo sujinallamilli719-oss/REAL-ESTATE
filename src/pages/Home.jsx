@@ -128,7 +128,7 @@ function Home() {
 
         <div className="property-grid">
 
-          {properties.slice(0, 3).map((property) => (
+          {properties.slice(0, 6).map((property) => (
             <PropertyCard
               key={property.id}
               property={property}
